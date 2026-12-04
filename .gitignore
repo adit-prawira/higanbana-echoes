@@ -1,0 +1,44 @@
+# Godot 4 generated files
+.godot/
+.mono/
+/android/
+
+# .NET build output
+bin/
+obj/
+out/
+TestResults/
+coverage/
+*.trx
+*.coverage
+
+# Exported game builds
+/build/
+/dist/
+/export/
+/exports/
+
+# IDEs and user-specific settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.userprefs
+*.suo
+*.csproj.user
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.old
+*.orig
+*.rej
+
+# Local agent instructions and handoffs
+AGENTS.md
+.opencode/
