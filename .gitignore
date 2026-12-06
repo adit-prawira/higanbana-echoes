@@ -39,6 +39,11 @@ Desktop.ini
 *.orig
 *.rej
 
+# Markdown documentation
+*.md
+!/README.md
+!/docs/**/*.md
+
 # Local agent instructions and handoffs
 AGENTS.md
 .opencode/
