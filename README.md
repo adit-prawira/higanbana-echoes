@@ -28,4 +28,21 @@ git clone https://github.com/adit-prawira/higanbana-echoes.git
 cd higanbana-echoes
 ```
 
-Build and run instructions will be added with the initial Godot project.
+### Open and Run
+
+1. Open `game/project.godot` using Godot's .NET edition.
+2. Open `game/Higanbana Echoes.sln` in Rider if you want to edit or build the C# code.
+3. Build the solution:
+
+   ```sh
+   cd game
+   dotnet build "Higanbana Echoes.sln"
+   ```
+
+4. In Godot, select **Play Project** to launch `first_steps.tscn`.
+
+### Controls
+
+- **WASD:** Walk
+- **Mouse:** Orbit camera
+- **Escape:** Pause or resume
